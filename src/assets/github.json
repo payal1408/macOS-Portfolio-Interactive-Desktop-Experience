@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "image": "https://plus.unsplash.com/premium_photo-1732721751509-d487d00373be?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "title": "Portfolio Website",
+        "description": "A modern and responsive personal portfolio website built with React, showcasing projects, skills, and contact information.",
+        "tags": [
+            "React",
+            "SCSS",
+            "JavaScript",
+            "Responsive Design"
+        ],
+        "repoLink": "https://github.com/username/portfolio",
+        "demoLink": "https://portfolio.vercel.app"
+    },
+    {
+        "id": 2,
+        "image": "https://plus.unsplash.com/premium_photo-1783646060082-266f610c4aa5?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "title": "Campus Website",
+        "description": "A responsive college website with multiple sections including courses, faculty, gallery, and contact page.",
+        "tags": [
+            "HTML",
+            "CSS",
+            "Tailwind CSS",
+            "JavaScript"
+        ],
+        "repoLink": "https://github.com/username/campus-website",
+        "demoLink": "https://username.github.io/campus-website"
+    },
+    {
+        "id": 3,
+        "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "title": "InstaPost",
+        "description": "A full-stack social media application where users can upload images, create posts, and interact with content.",
+        "tags": [
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "ImageKit"
+        ],
+        "repoLink": "https://github.com/username/instapost",
+        "demoLink": "https://instapost.vercel.app"
+    },
+    {
+        "id": 4,
+        "image": "https://images.unsplash.com/photo-1554629947-334ff61d85dc?q=80&w=736&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "title": "To-Do App",
+        "description": "A task management application with CRUD operations and local storage support for persistent data.",
+        "tags": [
+            "React",
+            "JavaScript",
+            "CSS"
+        ],
+        "repoLink": "https://github.com/username/todo-app",
+        "demoLink": "https://todo-app.vercel.app"
+    },
+    {
+        "id": 5,
+        "image": "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "title": "Weather App",
+        "description": "A weather forecasting application that displays real-time weather information using a weather API.",
+        "tags": [
+            "React",
+            "API",
+            "CSS",
+            "JavaScript"
+        ],
+        "repoLink": "https://github.com/username/weather-app",
+        "demoLink": "https://weather-app.vercel.app"
+    },
+    {
+        "id": 6,
+        "image": "https://images.unsplash.com/photo-1541275055241-329bbdf9a191?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "title": "E-Commerce Store",
+        "description": "An online shopping platform with product listing, filtering, cart functionality, and responsive UI.",
+        "tags": [
+            "React",
+            "Redux",
+            "Tailwind CSS",
+            "Fake Store API"
+        ],
+        "repoLink": "https://github.com/username/ecommerce-store",
+        "demoLink": "https://ecommerce-store.vercel.app"
+    }
+]
